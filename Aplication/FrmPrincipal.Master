@@ -1,0 +1,125 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="FrmPrincipal.master.vb" Inherits="ClienteERP.FrmPrincipal" %>
+
+<%@ Register Assembly="Telerik.Web.UI" Namespace="Telerik.Web.UI" TagPrefix="telerik" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns='http://www.w3.org/1999/xhtml' style="height:100%;">
+<head runat="server">
+    <title>Sistema de planificación de recursos empresariales -- ERP TGData</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link href="../styles/w3.css" rel="stylesheet" />
+    <link id="Link4" runat="server" rel="shortcut icon" href="~/Images/favicon.ico" type="image/x-icon" />  
+    <link id="Link5" runat="server" rel="icon" href="~/Images/favicon.ico" type="image/ico" /> 
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="description" content="Sistema de planificación de recursos empresariales. TGDATA" />
+    <meta name="keywords" content="Tgdata, Recursos, Inventarios, Nomina, Crm" />
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimun-scale=1.0" />
+    <link href="../lib/jquery-ui/jquery-ui.css" rel="stylesheet" />
+    <link rel="Stylesheet" href="~/Styles/StyleSheet1.css" />
+    <link rel="Stylesheet" href="~/Styles/Estilos.css" />
+    <style type="text/css">
+        .MyImageButton {
+            cursor: pointer;
+        }
+
+        .EditFormHeader td {
+            font-size: 14px;
+            padding: 4px !important;
+            color: #0066cc;
+        }
+    </style>
+    <script type="text/javascript">
+        function onRequestStart(sender, args) {
+            if (args.get_eventTarget().indexOf("ExportTo") >= 0) {
+                args.set_enableAjax(false);
+            }
+        }
+    </script>
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server" />
+    <telerik:RadStyleSheetManager ID="RadStyleSheetManager1" runat="server" />
+</head>
+<body style="height:100%;">
+    <form id="form1" runat="server" style="height: 100%; width: Auto;">
+        <div style="height: 100%; width: Auto">
+            <telerik:RadScriptManager ID="RadScriptManager1" runat="server" />
+            <telerik:RadAjaxManager ID="RadAjaxM1" runat="server">
+                <ClientEvents OnRequestStart="onRequestStart" />
+                <AjaxSettings>
+                    <telerik:AjaxSetting AjaxControlID="RadMenu1">
+                        <UpdatedControls>
+                            <telerik:AjaxUpdatedControl ControlID="RadMenu1" />
+                        </UpdatedControls>
+                    </telerik:AjaxSetting>
+                    <telerik:AjaxSetting AjaxControlID="RadMenu1">
+                        <UpdatedControls>
+                            <telerik:AjaxUpdatedControl ControlID="ContentPlaceHolder1" />
+                        </UpdatedControls>
+                    </telerik:AjaxSetting>
+                    <telerik:AjaxSetting AjaxControlID="ContentPlaceHolder1">
+                        <UpdatedControls>
+                            <telerik:AjaxUpdatedControl ControlID="RadMenu1" />
+                        </UpdatedControls>
+                    </telerik:AjaxSetting>
+                </AjaxSettings>
+            </telerik:RadAjaxManager>
+            <telerik:RadSkinManager ID="RadSkinManager1" runat="server" Skin="Default" />
+            <input type="hidden" id="dw" runat="server" />
+            <input type="hidden" id="dh" runat="server" />
+            <table style="border: none; border-collapse: collapse; width:100%;">
+                <tr>
+                    <td>
+                        <div style="text-align: center; width: Auto; background: linear-gradient(to right,#00AAFF,#0066CC); border: none; font-size: medium; color: white; font-family:Verdana">
+                            Sistema de Planificación de Recursos Empresariales. ERP -- TGDATA
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <telerik:RadMenu RenderMode="Auto" runat="server" ID="RadMenu1" ShowToggleHandle="True" Skin="MetroTouch" EnableRootItemScroll="true" Font-Size="12px" Style="z-index: 2000;" />
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div style="text-align: left; width: 100%; height:100%; font-size:11px; font-family:Verdana;">
+                            <telerik:RadFormDecorator RenderMode="Auto" ID="rfd_Dcrtor" runat="Server" DecorationZoneID="ContentPlaceHolder1" DecoratedControls="All" />
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div style="background-color: #333; width: 100%; bottom: 0; position: fixed; z-index:2003;">
+            <telerik:RadMenu RenderMode="Auto" runat="server" ID="RadMenu2" Skin="BlackMetroTouch" Font-Size="X-Small" dir="rtl">
+                <Items>
+                    <telerik:RadMenuItem Text="Desarrollado por TGDATA">
+                        <GroupSettings ExpandDirection="Up" />
+                        <ContentTemplate>
+                            <div style="background-color: white; padding: 10px; z-index:2003;">
+                                <a href="https://www.tgdata.com.co" target="_blank"><asp:Image ID="Image2" runat="server" ImageUrl="~/Images/TgData.png"
+                                    AlternateText="Logo TG Data" Width="280px" /></a>
+                            </div>
+                        </ContentTemplate>
+                    </telerik:RadMenuItem>
+                    <telerik:RadMenuItem IsSeparator="True" />
+                    <telerik:RadMenuItem Text="Logo">
+                        <GroupSettings ExpandDirection="Up" />
+                        <ContentTemplate>
+                            <div style="background-color: white; padding: 10px; z-index:2003;">
+                                <asp:Image ID="Image1" runat="server" ImageUrl="~/Images/LogoERP.png" AlternateText="Logo ERP TG Data" Width="280px" />
+                            </div>
+                        </ContentTemplate>
+                    </telerik:RadMenuItem>
+                    <telerik:RadMenuItem IsSeparator="True" />
+                    <telerik:RadMenuItem Text="W:">
+                        <ContentTemplate>
+                            <div style="background-color: white; padding: 10px; z-index:2003;">
+                                <asp:Image ID="Image3" runat="server" ImageUrl="~/Images/LogoERP.png" AlternateText="Logo ERP TG Data" Width="280px" />
+                            </div>
+                        </ContentTemplate>
+                    </telerik:RadMenuItem>
+                </Items>
+            </telerik:RadMenu>
+        </div>
+    </form>
+</body>
+</html>

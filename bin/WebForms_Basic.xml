@@ -1,0 +1,1085 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+ClienteERP
+</name>
+</assembly>
+<members>
+<member name="T:ClienteERP.My.MyWebExtension">
+ <summary>
+ Módulo usado para definir las propiedades que están disponibles en el espacio de nombres My para proyectos web.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="P:ClienteERP.My.MyWebExtension.Computer">
+ <summary>
+ Devuelve información sobre el equipo host.
+ </summary>
+</member>
+<member name="P:ClienteERP.My.MyWebExtension.User">
+ <summary>
+ Devuelve información del usuario web actual.
+ </summary>
+</member>
+<member name="P:ClienteERP.My.MyWebExtension.Request">
+ <summary>
+ Devuelve un objeto Request.
+ </summary>
+</member>
+<member name="P:ClienteERP.My.MyWebExtension.Response">
+ <summary>
+ Devuelve un objeto Response.
+ </summary>
+</member>
+<member name="P:ClienteERP.My.MyWebExtension.Log">
+ <summary>
+ Devuelve el objeto de registro Asp.
+ </summary>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._RadAjaxManager1">
+<summary>
+Control RadAjaxManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._hfl_MK">
+<summary>
+Control hfl_MK.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._lbl_Titulo">
+<summary>
+Control lbl_Titulo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._RadSplitter2">
+<summary>
+Control RadSplitter2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._RadPane1">
+<summary>
+Control RadPane1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._Rdg_Usrios">
+<summary>
+Control Rdg_Usrios.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._Wnd_MdfcarPwd">
+<summary>
+Control Wnd_MdfcarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._Wnd_MdfcarPwdInner">
+<summary>
+Control Wnd_MdfcarPwdInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._hfl_CUsrioPwd">
+<summary>
+Control hfl_CUsrioPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._lbl_TitCmbiarPwd">
+<summary>
+Control lbl_TitCmbiarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._Table4">
+<summary>
+Control Table4.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._tbx_NvoPwd">
+<summary>
+Control tbx_NvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._rfv_NvoPwd">
+<summary>
+Control rfv_NvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._tbx_CNvoPwd">
+<summary>
+Control tbx_CNvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._rfv_CNvoPwd">
+<summary>
+Control rfv_CNvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._cmv_NvoPwd">
+<summary>
+Control cmv_NvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._btn_CmbiarPwd">
+<summary>
+Control btn_CmbiarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._btn_CnclarCPwd">
+<summary>
+Control btn_CnclarCPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._lbl_ErrorMdfcarPwd">
+<summary>
+Control lbl_ErrorMdfcarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._lbl_OkMdfcarPwd">
+<summary>
+Control lbl_OkMdfcarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._vsm_CmbiarPwd">
+<summary>
+Control vsm_CmbiarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._Wnd_ActvarUsrio">
+<summary>
+Control Wnd_ActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._Wnd_ActvarUsrioInner">
+<summary>
+Control Wnd_ActvarUsrioInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._hfl_CUsrioActvar">
+<summary>
+Control hfl_CUsrioActvar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._lbl_TitActvarUsrio">
+<summary>
+Control lbl_TitActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._Table1">
+<summary>
+Control Table1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._btn_ActvarUsrio">
+<summary>
+Control btn_ActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._btn_CnclarActvarUsrio">
+<summary>
+Control btn_CnclarActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._lbl_ErrorActvarUsrio">
+<summary>
+Control lbl_ErrorActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._lbl_OkActvarUsrio">
+<summary>
+Control lbl_OkActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmActvarUsrio._SqlD_Usrios">
+<summary>
+Control SqlD_Usrios.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._Hfl_CdgoUsrio">
+<summary>
+Hfl_CdgoUsrio control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._Hfl_CdgoPrmter">
+<summary>
+Hfl_CdgoPrmter control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._Hfl_NmbreCdgoPrmter">
+<summary>
+Hfl_NmbreCdgoPrmter control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._Hfl_MnsjePrmter">
+<summary>
+Hfl_MnsjePrmter control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._Hfl_NmbreMnsjePrmter">
+<summary>
+Hfl_NmbreMnsjePrmter control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._Hfl_CVstaL">
+<summary>
+Hfl_CVstaL control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._Hfl_CVstaR">
+<summary>
+Hfl_CVstaR control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._Hfl_CVstaT">
+<summary>
+Hfl_CVstaT control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._Hfl_CVstaB">
+<summary>
+Hfl_CVstaB control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmAuto._PHCntndor">
+<summary>
+PHCntndor control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCmbiarPWD._RAMproxy1">
+<summary>
+Control RAMproxy1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCmbiarPWD._RadAjaxLoadingPanel1">
+<summary>
+Control RadAjaxLoadingPanel1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCmbiarPWD._ChangePassword1">
+<summary>
+Control ChangePassword1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._RAMproxy1">
+<summary>
+Control RAMproxy1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._RadAjaxLoadingPanel1">
+<summary>
+Control RadAjaxLoadingPanel1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._pnl_Vistas">
+<summary>
+Control pnl_Vistas.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._lbl_DatosBasicos">
+<summary>
+Control lbl_DatosBasicos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._Table1">
+<summary>
+Control Table1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._lbl_PswAnterior">
+<summary>
+Control lbl_PswAnterior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._txb_CurrentPw">
+<summary>
+Control txb_CurrentPw.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._rfv_PswAnterior">
+<summary>
+Control rfv_PswAnterior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._lbl_QstNew">
+<summary>
+Control lbl_QstNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._txb_QstNew">
+<summary>
+Control txb_QstNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._rfv_PswNuevo">
+<summary>
+Control rfv_PswNuevo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._lbl_RspNew">
+<summary>
+Control lbl_RspNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._txb_RspNew">
+<summary>
+Control txb_RspNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._rfv_RspNew">
+<summary>
+Control rfv_RspNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._lbl_RspConf">
+<summary>
+Control lbl_RspConf.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._txb_RspConf">
+<summary>
+Control txb_RspConf.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._rfv_RspConf">
+<summary>
+Control rfv_RspConf.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._ResponseCompare">
+<summary>
+Control ResponseCompare.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._lbl_Errores">
+<summary>
+Control lbl_Errores.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._vs_Errores">
+<summary>
+Control vs_Errores.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._Btn_CambiarPrRes">
+<summary>
+Control Btn_CambiarPrRes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmCPrgntaRspsta._Btn_CancelPrRes">
+<summary>
+Control Btn_CancelPrRes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._Link4">
+<summary>
+Control Link4.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._Link5">
+<summary>
+Control Link5.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._ContentPlaceHolder2">
+<summary>
+Control ContentPlaceHolder2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._RadStyleSheetManager1">
+<summary>
+Control RadStyleSheetManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._form1">
+<summary>
+Control form1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._RadScriptManager1">
+<summary>
+Control RadScriptManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._RadAjaxM1">
+<summary>
+Control RadAjaxM1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._RadSkinManager1">
+<summary>
+Control RadSkinManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._dw">
+<summary>
+Control dw.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._dh">
+<summary>
+Control dh.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._RadMenu1">
+<summary>
+Control RadMenu1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._rfd_Dcrtor">
+<summary>
+Control rfd_Dcrtor.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._ContentPlaceHolder1">
+<summary>
+Control ContentPlaceHolder1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._RadMenu2">
+<summary>
+Control RadMenu2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._Image2">
+<summary>
+Control Image2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._Image1">
+<summary>
+Control Image1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmPrincipal._Image3">
+<summary>
+Control Image3.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmURgstrdo._RAMproxy1">
+<summary>
+Control RAMproxy1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmURgstrdo._pnl_Bienvenida">
+<summary>
+Control pnl_Bienvenida.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmURgstrdo._lbl_Bienvenido">
+<summary>
+Control lbl_Bienvenido.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmURgstrdo._lbl_Persona">
+<summary>
+Control lbl_Persona.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmURgstrdo._Btn_AceptarBienvenida">
+<summary>
+Control Btn_AceptarBienvenida.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._Link1">
+<summary>
+Control Link1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._Link2">
+<summary>
+Control Link2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._RadStyleSheetManager1">
+<summary>
+Control RadStyleSheetManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._form1">
+<summary>
+Control form1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._RadScriptManager1">
+<summary>
+Control RadScriptManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._RadSkinManager1">
+<summary>
+Control RadSkinManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._RadFromDecorator">
+<summary>
+Control RadFromDecorator.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._hfl_MWhere">
+<summary>
+Control hfl_MWhere.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._miDiv">
+<summary>
+Control miDiv.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._Hfl_CdgoPrmter">
+<summary>
+Control Hfl_CdgoPrmter.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._Hfl_NmbreCdgoPrmter">
+<summary>
+Control Hfl_NmbreCdgoPrmter.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._Hfl_MsnjePrmter">
+<summary>
+Control Hfl_MsnjePrmter.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.FrmVzorCrud._Hfl_NmbreMsnjePrmter">
+<summary>
+Control Hfl_NmbreMsnjePrmter.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP._Default._RadStyleSheetManager1">
+<summary>
+Control RadStyleSheetManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP._Default._form1">
+<summary>
+Control form1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP._Default._RadScriptManager1">
+<summary>
+Control RadScriptManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP._Default._RadAjaxManager1">
+<summary>
+Control RadAjaxManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:ClienteERP.Login._Link1">
+<summary>
+Link1 control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.Login._Link2">
+<summary>
+Link2 control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.Login._form1">
+<summary>
+form1 control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.Login._RadScriptManager1">
+<summary>
+RadScriptManager1 control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.Login._Login1">
+<summary>
+Login1 control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.Login._lbl_prueba">
+<summary>
+lbl_prueba control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.RcprarPWD._Link1">
+<summary>
+Link1 control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.RcprarPWD._Link2">
+<summary>
+Link2 control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.RcprarPWD._form1">
+<summary>
+form1 control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.RcprarPWD._RadScriptManager1">
+<summary>
+RadScriptManager1 control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ClienteERP.RcprarPWD._PsswRcvry">
+<summary>
+PsswRcvry control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+</members>
+</doc>
